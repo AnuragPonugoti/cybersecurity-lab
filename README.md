@@ -18,3 +18,6 @@ Identify the generated events and explain why failed sign-ins alone do not estab
 ---
 
 Part of the [Anurag Ponugoti technical portfolio](https://github.com/AnuragPonugoti). Learning materials are AI-assisted; practical results will be recorded only after execution.
+
+## Diagnostic script
+- [Read local authentication events](scripts/read-auth-events.ps1) — draft, untested.
